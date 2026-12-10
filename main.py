@@ -9,6 +9,10 @@
 #   9am complaint is fixed by 9:05, and the next fix lands before humans
 #   finish scheduling the meeting."
 #
+# The 9am/9:05 pair is the whole argument in miniature: agents compress
+# into five minutes the loop humans stretch into meetings. The sentence
+# keeps one clock, one contrast, and no second clause that hedges it.
+#
 # Why this sentence: it answers the question head-on (agents win) with a
 # concrete reason instead of a hedge — the feedback loop. A complaint filed
 # at 9am is a fixed build by 9:05: one sharp, checkable number. Then a
